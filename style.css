@@ -124,3 +124,14 @@ body.light .topbar{background:#ece4d2}
 .hero .arrow{margin-top:50px;font-size:30px}
 .hero-art{margin-top:-20px}
 @media(max-width:700px){.hero{padding-top:40px;padding-bottom:20px;gap:40px}.hero .arrow{margin-top:25px}}
+.proj-archive{padding:50px 0;border-top:1px solid var(--line);margin-top:20px}
+.arc-head{max-width:720px;margin:0 0 30px}
+.arc-head h2{font-family:Georgia,serif;font-size:32px;margin:0 0 10px;letter-spacing:-.01em}
+.arc-head p{color:var(--muted);font-size:15px;line-height:1.7;margin:0 0 18px}
+.arc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.arc-chip{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:4px;font-size:13px;letter-spacing:.02em;color:var(--text);text-decoration:none;background:transparent;transition:border-color .2s,color .2s,background .15s}
+.arc-chip:hover{border-color:var(--accent);color:var(--accent);background:rgba(232,139,89,.06)}
+.archive-cta{margin:30px 0;padding:22px 24px;border:1px dashed var(--line);border-radius:6px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.archive-cta p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+.archive-cta strong{color:var(--text)}
+@media(max-width:700px){.arc-grid{grid-template-columns:repeat(2,1fr)}.arc-head h2{font-size:26px}}
